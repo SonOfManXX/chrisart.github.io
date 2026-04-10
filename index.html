@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christopher Goteh - 3D Automotive Designer & Environment Artist</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="logo-loader">
+            <div class="loader-ring"></div>
+            <span class="loader-text">CHRISGABE</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">CG</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#blog" class="nav-link">Insights</a></li>
+                <li><a href="#products" class="nav-link">Store</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-bg" style="background-image: url('profile.jpg')"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Christopher Goteh</h1>
+                <p class="hero-subtitle">3D Automotive Designer & Environment Artist</p>
+                <p class="hero-tagline">Crafting cinematic renders, hyper-detailed models, and immersive digital environments</p>
+            </div>
+            <a href="#portfolio" class="scroll-indicator">
+                <span>Explore My Work</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="profile.jpg" alt="Christopher Goteh">
+                </div>
+                <div class="about-content">
+                    <h2>About Me</h2>
+                    <p>I'm a 3D artist and digital designer specializing in automotive design, mechanical modeling, and photorealistic environment creation. With expertise in Blender, CAD, and industry-standard tools, I create assets that bridge the gap between concept art and production-ready 3D models.</p>
+                    
+                    <h3>Specializations</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card">
+                            <span class="skill-icon">⚙️</span>
+                            <h4>3D Modeling</h4>
+                            <p>Blender, FBX, OBJ, CAD</p>
+                        </div>
+                        <div class="skill-card">
+                            <span class="skill-icon">🚗</span>
+                            <h4>Automotive Design</h4>
+                            <p>Concept cars, mechanical details</p>
+                        </div>
+                        <div class="skill-card">
+                            <span class="skill-icon">🌍</span>
+                            <h4>Environment Art</h4>
+                            <p>Immersive worldbuilding</p>
+                        </div>
+                        <div class="skill-card">
+                            <span class="skill-icon">📸</span>
+                            <h4>Rendering</h4>
+                            <p>Photorealistic visualization</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2>Portfolio</h2>
+            
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Work</button>
+                <button class="filter-btn" data-filter="automotive">Automotive</button>
+                <button class="filter-btn" data-filter="mechanical">Mechanical</button>
+                <button class="filter-btn" data-filter="environments">Environments</button>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- Automotive Projects -->
+                <div class="gallery-item" data-category="automotive">
+                    <div class="gallery-image">
+                        <img src="https://via.placeholder.com/600x400?text=McLaren+MP12+3D+Render" alt="McLaren MP12">
+                        <div class="gallery-overlay">
+                            <h3>McLaren MP12 – 3D Concept Render</h3>
+                            <p>Photorealistic automotive design</p>
+                            <button class="view-btn">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="automotive">
+                    <div class="gallery-image">
+                        <img src="https://via.placeholder.com/600x400?text=Audi+RSQ+Concept" alt="Audi RSQ">
+                        <div class="gallery-overlay">
+                            <h3>Audi RSQ Concept – Design Sketches</h3>
+                            <p>Early design phase exploration</p>
+                            <button class="view-btn">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="automotive">
+                    <div class="gallery-image">
+                        <img src="https://via.placeholder.com/600x400?text=Aston+Martin+VIE" alt="Aston Martin">
+                        <div class="gallery-overlay">
+                            <h3>Aston Martin VIE GH – Anniversary Concept</h3>
+                            <p>Luxury automotive visualization</p>
+                            <button class="view-btn">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mechanical Projects -->
+                <div class="gallery-item" data-category="mechanical">
+                    <div class="gallery-image">
+                        <img src="https://via.placeholder.com/600x400?text=Engine+Piston" alt="Engine Piston">
+                        <div class="gallery-overlay">
+                            <h3>Engine Piston & Connecting Rod</h3>
+                            <p>Mechanical CAD + Blender Model</p>
+                            <button class="view-btn">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="mechanical">
+                    <div class="gallery-image">
+                        <img src="https://via.placeholder.com/600x400?text=Mechanical+Details" alt="Mechanical Assembly">
+                        <div class="gallery-overlay">
+                            <h3>Mechanical Assembly Study</h3>
+                            <p>High-precision technical modeling</p>
+                            <button class="view-btn">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Environment Projects -->
+                <div class="gallery-item" data-category="environments">
+                    <div class="gallery-image">
+                        <img src="https://via.placeholder.com/600x400?text=Urban+Environment" alt="Urban Scene">
+                        <div class="gallery-overlay">
+                            <h3>Urban Parking Structure</h3>
+                            <p>Environmental worldbuilding</p>
+                            <button class="view-btn">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="environments">
+                    <div class="gallery-image">
+                        <img src="https://via.placeholder.com/600x400?text=Showroom" alt="Showroom Design">
+                        <div class="gallery-overlay">
+                            <h3>Luxury Showroom Interior</h3>
+                            <p>Photorealistic interior design</p>
+                            <button class="view-btn">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog / Insights Section -->
+    <section id="blog" class="blog">
+        <div class="container">
+            <h2>Latest Insights</h2>
+            
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://via.placeholder.com/400x250?text=McLaren+Design" alt="Blog Post">
+                        <span class="blog-date">Feb 9, 2026</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>McLaren MP12 – 3D Concept Render</h3>
+                        <p>Exploring the design process behind creating a photorealistic 3D concept car model. This project showcases advanced Blender techniques and rendering optimization.</p>
+                        <a href="https://chrisgabeblog.wordpress.com/2026/02/09/mclaren-mp12-3d-concept-render/" class="read-more">Read Article →</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://via.placeholder.com/400x250?text=Audi+Sketches" alt="Blog Post">
+                        <span class="blog-date">Feb 9, 2026</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Audi RSQ Concept – Early Design Sketches</h3>
+                        <p>The ideation phase of automotive design. From hand-drawn sketches to digital refinement, exploring how initial concepts evolve into full 3D models.</p>
+                        <a href="https://chrisgabeblog.wordpress.com/2026/02/09/audi-rsq-concept-early-design-sketches/" class="read-more">Read Article →</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://via.placeholder.com/400x250?text=Aston+Martin" alt="Blog Post">
+                        <span class="blog-date">Sep 13, 2024</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Aston Martin VIE GH – Anniversary Concept</h3>
+                        <p>A deep dive into creating a luxury automotive concept that celebrates design heritage. This project explores advanced rendering and material techniques.</p>
+                        <a href="https://chrisgabeblog.wordpress.com/2024/09/13/aston-martin-vie-gh-anniversary-100-concept/" class="read-more">Read Article →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products / Store Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2>Available Models & Assets</h2>
+            <p class="section-subtitle">High-quality 3D models ready for your projects</p>
+            
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x300?text=Audi+RSQ+Model" alt="Audi RSQ Model">
+                        <span class="product-badge">Model</span>
+                    </div>
+                    <div class="product-content">
+                        <h3>Audi RSQ Concept Car</h3>
+                        <p>High Quality 3D Model (Blender / FBX / OBJ)</p>
+                        <div class="product-formats">
+                            <span class="format">Blender</span>
+                            <span class="format">FBX</span>
+                            <span class="format">OBJ</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="price">$49.99</span>
+                            <a href="https://gaberoot75.gumroad.com/l/hqghi" target="_blank" class="buy-btn">Buy Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x300?text=Engine+Piston" alt="Engine Model">
+                        <span class="product-badge">CAD</span>
+                    </div>
+                    <div class="product-content">
+                        <h3>Engine Piston & Connecting Rod</h3>
+                        <p>Mechanical CAD + Blender Model</p>
+                        <div class="product-formats">
+                            <span class="format">Blender</span>
+                            <span class="format">STEP</span>
+                            <span class="format">IGES</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="price">$39.99</span>
+                            <a href="https://gaberoot75.gumroad.com/l/xqngi" target="_blank" class="buy-btn">Buy Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x300?text=Environment+Pack" alt="Asset Pack">
+                        <span class="product-badge">Pack</span>
+                    </div>
+                    <div class="product-content">
+                        <h3>Hostage in Aisle 9</h3>
+                        <p>Complete Environment & Asset Collection</p>
+                        <div class="product-formats">
+                            <span class="format">Blender</span>
+                            <span class="format">Textures</span>
+                            <span class="format">HDRIs</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="price">$59.99</span>
+                            <a href="https://gaberoot75.gumroad.com/l/fwtki" target="_blank" class="buy-btn">Buy Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="store-cta">
+                <p>Browse more assets and models</p>
+                <a href="https://gaberoot75.gumroad.com/" target="_blank" class="cta-btn">Visit Gumroad Store →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get in Touch</h2>
+            <p class="section-subtitle">Let's collaborate on your next project</p>
+
+            <div class="contact-wrapper">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="6" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+
+                <div class="contact-info">
+                    <h3>Connect With Me</h3>
+                    <div class="social-links">
+                        <a href="https://www.artstation.com/chrisgabe" target="_blank" class="social-link">
+                            <span>ArtStation</span>
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M0 0h24v24H0z" fill="none"/><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/></svg>
+                        </a>
+                        <a href="https://chrisgabeblog.wordpress.com/" target="_blank" class="social-link">
+                            <span>Blog</span>
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M0 0h24v24H0z" fill="none"/><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/></svg>
+                        </a>
+                        <a href="https://gaberoot75.gumroad.com/" target="_blank" class="social-link">
+                            <span>Gumroad</span>
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M0 0h24v24H0z" fill="none"/><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/></svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/christopher-goteh-gabe-424025163/" target="_blank" class="social-link">
+                            <span>LinkedIn</span>
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M0 0h24v24H0z" fill="none"/><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Christopher Goteh. All rights reserved. | 3D Design • Automotive Art • Digital Creation</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
